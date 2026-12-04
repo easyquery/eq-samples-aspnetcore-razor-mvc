@@ -4,8 +4,8 @@
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
   </PropertyGroup>
   <ItemGroup Label="EasyQuery and EasyData">
-    <PackageVersion Include="EasyData.Exporters.ClosedXML" Version="1.6.0" />
-    <PackageVersion Include="EasyData.Exporters.PdfSharp" Version="1.6.0" />
+    <PackageVersion Include="EasyData.Exporters.ClosedXML" Version="1.7.0" />
+    <PackageVersion Include="EasyData.Exporters.PdfSharp" Version="1.7.0" />
     <PackageVersion Include="Korzh.EasyQuery.AspNetCore" Version="7.5.1" />
     <PackageVersion Include="Korzh.EasyQuery.DataExport" Version="7.5.1" />
     <PackageVersion Include="Korzh.EasyQuery.Db" Version="7.5.1" />
