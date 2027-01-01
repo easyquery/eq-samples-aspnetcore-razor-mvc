@@ -21,9 +21,9 @@ A variant of this sample with the client code written in TypeScript and bundled 
 | .NET | .NET 10 (`net10.0`) |
 | Platform | ASP.NET Core |
 | UI framework | **Razor Pages** |
-| EasyQuery for .NET | **7.5.0** — `Korzh.EasyQuery.AspNetCore`, `Korzh.EasyQuery.EntityFrameworkCore.Relational`, `Korzh.EasyQuery.EntityFrameworkCore.Identity`, `Korzh.EasyQuery.DataExport`, `Korzh.EasyQuery.RazorUi`, `Korzh.EasyQuery.SqLiteGate`, `Korzh.EasyQuery.SqlServerGate` |
-| EasyData exporters | 1.6.0 — `EasyData.Exporters.PdfSharp` (PDF), `EasyData.Exporters.ClosedXML` (Excel) |
-| EasyQuery.JS | **7.5.1**, loaded from CDN (`eq.enterprise.min.js`, `eq.core.min.css`); charts by Google Charts |
+| EasyQuery for .NET | **7.5.2** — `Korzh.EasyQuery.AspNetCore`, `Korzh.EasyQuery.EntityFrameworkCore.Relational`, `Korzh.EasyQuery.EntityFrameworkCore.Identity`, `Korzh.EasyQuery.DataExport`, `Korzh.EasyQuery.RazorUi`, `Korzh.EasyQuery.SqLiteGate`, `Korzh.EasyQuery.SqlServerGate` |
+| EasyData exporters | 1.7.2 — `EasyData.Exporters.PdfSharp` (PDF), `EasyData.Exporters.ClosedXML` (Excel) |
+| EasyQuery.JS | **7.5.2**, loaded from CDN (`eq.enterprise.min.js`, `eq.core.min.css`); charts by Google Charts |
 | Query engine | SQL (`UseSqlManager()`) |
 | Data model source | EF Core `DbContext` (`UseDbContextWithoutIdentity<AppDbContext>`) |
 | EasyQuery API | Middleware — `app.MapEasyQuery(...)`, endpoint `/api/adhoc-reporting` |
@@ -151,7 +151,7 @@ belong to users, so the page needs a logged-in user.
    The two `EasyData.Exporters.*` packages add PDF and Excel export. If your data is in the same
    `DbContext` as Identity, add `Korzh.EasyQuery.EntityFrameworkCore.Identity` too (see step 4). The
    sample's versions are in [`Directory.Packages.props`](../Directory.Packages.props). Keep the
-   EasyQuery.JS version in the page's CDN links (`cdn.korzh.com/eq/7.5.1/...`) in line with them.
+   EasyQuery.JS version in the page's CDN links (`cdn.korzh.com/eq/7.5.2/...`) in line with them.
 2. **Add the server side.** In `Program.cs`:
 
    ```csharp
