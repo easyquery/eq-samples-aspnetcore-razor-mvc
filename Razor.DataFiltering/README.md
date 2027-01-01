@@ -18,8 +18,8 @@ Compare with [Mvc.DataFiltering](../Mvc.DataFiltering/README.md), which does the
 | .NET | .NET 10 (`net10.0`) |
 | Platform | ASP.NET Core |
 | UI framework | **Razor Pages** |
-| EasyQuery for .NET | **7.5.0** — `Korzh.EasyQuery.AspNetCore`, `Korzh.EasyQuery.Linq` (also `Korzh.EasyQuery.Db`, `Korzh.EasyQuery.SqLiteGate` for the "load model from DB" option below) |
-| EasyQuery.JS | **7.5.1**, loaded from CDN (`eq.enterprise.min.js`, `eq.core.min.css`) |
+| EasyQuery for .NET | **7.5.2** — `Korzh.EasyQuery.AspNetCore`, `Korzh.EasyQuery.Linq` (also `Korzh.EasyQuery.Db`, `Korzh.EasyQuery.SqLiteGate` for the "load model from DB" option below) |
+| EasyQuery.JS | **7.5.2**, loaded from CDN (`eq.enterprise.min.js`, `eq.core.min.css`) |
 | Query engine | LINQ over EF Core |
 | Data model source | The `Order` class and its navigation properties (`UseEntity`) |
 | EasyQuery API | Middleware — `app.MapEasyQuery(...)`, endpoint `/data-filtering` |
@@ -119,7 +119,7 @@ These steps add a filter bar to a list page of an existing ASP.NET Core Razor Pa
    ```
 
    The sample's versions are in [`Directory.Packages.props`](../Directory.Packages.props). Keep the
-   EasyQuery.JS version in the page's CDN links (`cdn.korzh.com/eq/7.5.1/...`) in line with them.
+   EasyQuery.JS version in the page's CDN links (`cdn.korzh.com/eq/7.5.2/...`) in line with them.
 2. **Add the server side.** In `Program.cs`:
 
    ```csharp
@@ -144,7 +144,7 @@ These steps add a filter bar to a list page of an existing ASP.NET Core Razor Pa
    the entity type and applies the user's conditions to the `IQueryable` you return.
 3. **Add the UI.** From [`Pages/Index.cshtml`](Pages/Index.cshtml), copy into your page:
    * the two placeholders: `<div id="FilterBar"></div>` and `<div id="ResultPanel"></div>`;
-   * the stylesheet `https://cdn.korzh.com/eq/7.5.1/eq.core.min.css`. The sample puts it into a
+   * the stylesheet `https://cdn.korzh.com/eq/7.5.2/eq.core.min.css`. The sample puts it into a
      `Styles` section, which the layouts of the standard templates don't render: either move the
      `<link>` out of the section, or add `@await RenderSectionAsync("Styles", required: false)`
      to the `<head>` of your `_Layout.cshtml`;

@@ -21,9 +21,9 @@ All EasyQuery settings are in one class — `Services/EasyQueryConfigurator.cs` 
 | .NET | **.NET 10** (`net10.0`) |
 | Platform | ASP.NET Core |
 | UI framework | **Razor Pages** |
-| EasyQuery for .NET | **7.5.0** — `Korzh.EasyQuery.AspNetCore`, `Korzh.EasyQuery.EntityFrameworkCore.Relational`, `Korzh.EasyQuery.DataExport`, `Korzh.EasyQuery.RazorUI`, `Korzh.EasyQuery.SqLiteGate`, `Korzh.EasyQuery.SqlServerGate` |
-| EasyData exporters | 1.6.0 — `EasyData.Exporters.PdfSharp` (PDF), `EasyData.Exporters.ClosedXML` (Excel) |
-| EasyQuery.JS | **7.5.1**, loaded from CDN (`eq.enterprise.min.js`, `eq.core.min.css`, `eq.view.min.css`); charts by Chart.js |
+| EasyQuery for .NET | **7.5.2** — `Korzh.EasyQuery.AspNetCore`, `Korzh.EasyQuery.EntityFrameworkCore.Relational`, `Korzh.EasyQuery.DataExport`, `Korzh.EasyQuery.RazorUI`, `Korzh.EasyQuery.SqLiteGate`, `Korzh.EasyQuery.SqlServerGate` |
+| EasyData exporters | 1.7.2 — `EasyData.Exporters.PdfSharp` (PDF), `EasyData.Exporters.ClosedXML` (Excel) |
+| EasyQuery.JS | **7.5.2**, loaded from CDN (`eq.enterprise.min.js`, `eq.core.min.css`, `eq.view.min.css`); charts by Chart.js |
 | Query engine | SQL (`EasyQueryManagerSql`) |
 | Data model source | EF Core `DbContext` (`UseDbContext<AppDbContext>`); an XML model file (`App_Data/NWindSQL.xml`) is included as an alternative |
 | EasyQuery API | Middleware — `app.MapEasyQuery()`, endpoint `/api/easyquery`, configured by `EasyQueryConfigurator` |
@@ -138,7 +138,7 @@ later) that works with its database through EF Core.
 
    The two `EasyData.Exporters.*` packages add PDF and Excel export; leave them out if you don't
    need it. The sample's versions are in [`Directory.Packages.props`](../Directory.Packages.props).
-   Keep the EasyQuery.JS version in the page's CDN links (`cdn.korzh.com/eq/7.5.1/...`) in line
+   Keep the EasyQuery.JS version in the page's CDN links (`cdn.korzh.com/eq/7.5.2/...`) in line
    with the `Korzh.EasyQuery.*` packages.
 2. **Add the server side.** Copy [`Services/EasyQueryConfigurator.cs`](Services/EasyQueryConfigurator.cs)
    into your project and adjust it:
