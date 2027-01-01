@@ -18,8 +18,8 @@ Unlike most other samples, this one does **not** use the EasyQuery middleware (`
 | .NET | .NET 10 (`net10.0`) |
 | Platform | ASP.NET Core |
 | UI framework | **MVC** (controllers + Razor views) |
-| EasyQuery for .NET | **7.5.0** — `Korzh.EasyQuery.AspNetCore`, `Korzh.EasyQuery.Linq` |
-| EasyQuery.JS | **7.5.1**, loaded from CDN (`eq.enterprise.min.js`, `eq.core.min.css`) |
+| EasyQuery for .NET | **7.5.2** — `Korzh.EasyQuery.AspNetCore`, `Korzh.EasyQuery.Linq` |
+| EasyQuery.JS | **7.5.2**, loaded from CDN (`eq.enterprise.min.js`, `eq.core.min.css`) |
 | Query engine | LINQ — filters are applied to an `IQueryable<Order>` via `DynamicQuery()` |
 | Data model source | The `Order` class and its navigation properties (`UseEntity`) |
 | Database | SQLite through EF Core 8 (SQL Server is prepared in commented code) |
@@ -126,7 +126,7 @@ on the server.
    ```
 
    The sample's versions are in [`Directory.Packages.props`](../Directory.Packages.props). Keep the
-   EasyQuery.JS version in the page's CDN links (`cdn.korzh.com/eq/7.5.1/...`) in line with them.
+   EasyQuery.JS version in the page's CDN links (`cdn.korzh.com/eq/7.5.2/...`) in line with them.
 2. **Add the server side.** Register the services in `Program.cs`:
 
    ```csharp
